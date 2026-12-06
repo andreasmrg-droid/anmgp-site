@@ -22,9 +22,7 @@ def head(title, desc, og_img, url, body_cls=''):
 <meta name="twitter:image" content="https://anmgp.com/{og_img}">
 <link rel="canonical" href="https://anmgp.com/{url}">
 <link rel="icon" href="/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=5">
+<link rel="stylesheet" href="/style.css?v=6">
 </head>
 <body class="{body_cls}">
 '''
@@ -51,7 +49,7 @@ def newsletter(heading='Stay in the loop'):
 '''
 
 def footer():
-    return f'''<footer><div class="wrap">© 2026 ANMGP Studio · <a href="/">anmgp.com</a> · <a href="mailto:info@anmgp.com">info@anmgp.com</a> · <a href="{DISCORD}" target="_blank" rel="noopener">Discord</a></div></footer>
+    return f'''<footer><div class="wrap">© 2026 ANMGP Studio · <a href="/">anmgp.com</a> · <a href="mailto:info@anmgp.com">info@anmgp.com</a> · <a href="{DISCORD}" target="_blank" rel="noopener">Discord</a> · <a href="/privacy/">Privacy</a></div></footer>
 {MENU_JS}
 {METRICOOL}
 </body>
