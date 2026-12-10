@@ -161,8 +161,8 @@ TL = dict(updated='18 Nov 2026', slug='trench-league', name='Trench League', app
 )
 TL['facts_txt'] = [(k, v.split('<a')[0].strip() if '<a' in v and k not in ('Steam', 'Trailer', 'Press contact') else ({'Steam': 'https://store.steampowered.com/app/5378190/', 'Trailer': 'https://www.youtube.com/watch?v=U1U60Q2gp5c', 'Press contact': 'info@anmgp.com'}.get(k, v))) for k, v in TL['facts_html']]
 
-AE = dict(slug='automotive-empire', name='Automotive Empire', appid=5190350, steam_name='Automotive_Empire', cls='ae', yt='Cq5T_GW8Kr4', hero_logo=True,
-  tags=['PC · Steam', 'Free demo coming soon', 'Single-player'],
+AE = dict(updated='10 Dec 2026', slug='automotive-empire', name='Automotive Empire', appid=5190350, steam_name='Automotive_Empire', cls='ae', yt='VNCIMj6KQks', hero_logo=True,
+  tags=['PC · Steam', 'Free demo out now', 'Single-player'],
   tagline='Start with one kart. Take the whole pyramid. A deep motorsport management sim where 21 championships run at once.',
   short="Start with one kart in a small garage. Expand your team from karting to the pinnacle of motorsport. Compete against 172 teams in 21 championships. Design every part, build and expand your campus. Enter the road car and racing parts markets and face another level of competition.",
   about_h='Start with one kart. Take the whole pyramid.',
@@ -176,12 +176,14 @@ AE = dict(slug='automotive-empire', name='Automotive Empire', appid=5190350, ste
             '<b>Lap-by-lap race days</b> with weather, tyres, safety cars and real-time pit calls.',
             '<b>The road car pays for the race car:</b> a live car market, a parts market and a campus of up to 20 buildings.',
             '<b>Mod-friendly</b> by design.'],
-  facts_html=[('Developer / publisher','ANMGP Studio'),('Platform','PC (Windows) · Steam'),('Release','Coming soon · Free demo coming soon'),('Price','TBA'),
+  facts_html=[('Developer / publisher','ANMGP Studio'),('Platform','PC (Windows) · Steam'),('Release','Coming soon · Free demo out now'),('Price','TBA'),
               ('Genre','Motorsport management simulation'),('Players','Single-player'),
+              ('Languages','English (interface + full audio); interface in French, German, Italian, Spanish (Spain), Spanish (Latin America), Portuguese (Brazil), Russian, Polish, Turkish, Japanese, Korean, Simplified Chinese, Thai, Vietnamese'),
+              ('Free demo','<a href="https://store.steampowered.com/app/5711620/Automotive_Empire_Demo/" target="_blank" rel="noopener">store.steampowered.com/app/5711620</a>'),
               ('Steam','<a href="https://store.steampowered.com/app/5190350/Automotive_Empire/" target="_blank" rel="noopener">store.steampowered.com/app/5190350</a>'),
-              ('Trailer','<a href="https://www.youtube.com/watch?v=Cq5T_GW8Kr4" target="_blank" rel="noopener">YouTube</a>'),('Press contact','<a href="mailto:info@anmgp.com">info@anmgp.com</a>')],
+              ('Trailer','<a href="https://www.youtube.com/watch?v=VNCIMj6KQks" target="_blank" rel="noopener">YouTube</a>'),('Press contact','<a href="mailto:info@anmgp.com">info@anmgp.com</a>')],
 )
-AE['facts_txt'] = [(k, {'Steam': 'https://store.steampowered.com/app/5190350/', 'Trailer': 'https://www.youtube.com/watch?v=Cq5T_GW8Kr4', 'Press contact': 'info@anmgp.com'}.get(k, v)) for k, v in AE['facts_html']]
+AE['facts_txt'] = [(k, {'Steam': 'https://store.steampowered.com/app/5190350/', 'Free demo': 'https://store.steampowered.com/app/5711620/', 'Trailer': 'https://www.youtube.com/watch?v=VNCIMj6KQks', 'Press contact': 'info@anmgp.com'}.get(k, v)) for k, v in AE['facts_html']]
 
 for g in (TL, AE):
     game_page(g)
