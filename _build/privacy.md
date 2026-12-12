@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: 6 December 2026**
+**Last updated: 12 December 2026**
 
 ANMGP Studio ("we", "us") is an independent game studio based in the United Arab Emirates. This page explains what personal information we handle through our website anmgp.com and our games Trench League and Automotive Empire (including their demos), why, for how long, and what you can do about it.
 
@@ -20,7 +20,9 @@ Contact for anything on this page: **[info@anmgp.com](mailto:info@anmgp.com)**
 
 **Feedback from the demos.** The demos of our games have a feedback form. If you send it, we receive by email: what you wrote, your ratings, an email address if you chose to give one, and technical details that help us fix problems (game version, operating system, language, graphics card, screen size, the screen you were on, and for bug reports the recent game log and game state). The log can contain file paths from your computer, which may show your Windows user name. It does not contain your Steam name or Steam ID. The form is delivered by a form-to-email service (FormSubmit). Sending feedback is always your choice. If you are under 16, please do not include your email address in feedback.
 
-**Achievements and saves.** These are handled by Steam under Steam's own privacy policy.
+**Progress milestones (demos).** The demos record anonymous progress milestones through Steam Stats, for example "finished the first race" or "completed the first season". Steam counts these in totals, and we only see how many players reached each step. We do not link them to you, and no other data is sent.
+
+**Achievements, stats and saves.** These are handled by Steam under Steam's own privacy policy.
 
 ## 2. Our website (anmgp.com)
 
